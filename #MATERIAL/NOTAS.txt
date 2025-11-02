@@ -1,0 +1,25 @@
+                                    NOTAS IMPORTANTES SOBRE O PROJECTO JF_MERCADINHO
+
+
+                                                   Email vendendor Novo   - Senha de App Gmail
+email : jfmercadinho47@gmail.com
+Passe : wxdk sbxz gthd umsi
+
+
+                                                  Email Administrador
+email : admin01@gmail.com
+Passe : 123456 - $2y$10$B84c8.zbCVv7n/EzWa/MZOE1N6ipgtbKqtvrqD54v2atmSzJrSlU2
+
+
+
+
+
+CRIPTOGRAFAR SENHA
+----------------------------------------------------------------------------------------------------
+                        echo password_hash('123', PASSWORD_DEFAULT);
+                                die();
+----------------------------------------------------------------------------------------------------
+
+
+ALTERAÇÃO PARA SE FAZER CRIAR SQL PARA TER TABELA PROMOÇÃO CLIENTES
+

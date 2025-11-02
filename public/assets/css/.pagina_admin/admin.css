@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.main-top i{
+  position: absolute;
+  right: 0;
+  margin: 10px 30px;
+  color: rgb(110, 109, 109);
+  cursor: pointer;
+}
+
+.main-skills{
+  display: flex;
+ 
+}
+
+.main-skills .card{
+  width: 23%;
+  margin: 10px;
+  background: #dfdddd;
+  text-align: center;
+  border-radius: 20px;
+  padding: 5px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.main-skills .card:hover{
+    background: #bdbdbdce;
+}
+
+.main-skills .card h3{
+  margin: 10px;
+  text-transform: capitalize;
+}
+
+.main-skills .card p{
+  font-size: 12px;
+}
+
+.main-skills .card .botao_admin {
+  background: orangered;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 12px;
+  margin-top: 9px;
+  cursor: pointer;
+}
+
+.card_img{
+    width: 50px;
+    height: 50px;
+    margin: 5px 80px;
+}
+
+                                                /** ENCOMENDAS**/
+.card_pedentes{
+    width: 23%;
+    margin: 10px;
+    background: #9ddbe9;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.card_pedentes:hover{
+    background: #b0e7f3;
+}
+
+.card_em_processamento{
+    width: 23%;
+    margin: 10px;
+    background: #ecdfb1;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.card_em_processamento:hover{
+    background: #f3e8be;
+}
+
+.card_enviadas{
+    width: 23%;
+    margin: 10px;
+    background: #8ad3b2;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.card_enviadas:hover{
+    background: #a3f0cd;
+}
+
+.card_canceladas{
+    width: 23%;
+    margin: 10px;
+    background: #e99299;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.card_canceladas:hover{
+    background: #f5abb1;
+}
+
+.encomendas_img{
+    width: 50px;
+    height: 50px;
+    margin: 10px 30px;
+}
+  
+.encomendas_letra{
+    margin-top: 35px;
+}
+
+.admin_ative{
+    height: 120px;
+}
+
+.main-skills .card .botao_admin:hover{
+  background: rgba(223, 70, 15, 0.856);
+}
+
+.main-skills .card i{
+  font-size: 35px;
+  padding: 10px;
+}
+
+.admin_dinable{
+    margin-top: 50px;
+    color: black;
+}
+
+.letra_produtos{
+    font-size: 14px;
+    color: white;
+}
+
+.letra_admins{
+    font-size: 14px;
+}
+
+.letra_produtos a {
+    font-size: 14px;
+}
+
+.admin_img{
+    width: 50px;
+    height: 60px;
+}

@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+  .footer {
+    background-color: #f3f3f3;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    border-top: 1px solid #eaeaea;
+  }
+
+  .footer h5 {
+    font-weight: 600;
+    color: #ee5337;
+    margin-bottom: 1.2rem;
+    position: relative;
+    font-size: 1rem;
+  }
+
+  .footer h5:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 2px;
+    background-color: #ee5337;
+  }
+
+  .footer p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* Links e ícones */
+  .footer .letra_ajuda {
+    color: #6c757d;
+    transition: all 0.3s ease;
+    text-decoration: none;
+  }
+
+  .footer .letra_ajuda:hover {
+    color: #081D45;
+    text-decoration: none;
+    padding-left: 5px;
+  }
+
+  .footer .icon-contato {
+    color: #ee5337;
+    margin-right: 10px;
+    font-size: 1rem;
+  }
+
+  /* Redes sociais */
+  .social-media a {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    background-color: #cbcfcb;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 36px;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+  }
+
+  .social-media .icon-contatos:hover {
+    background-color: #ee5337;
+    transform: translateY(-3px);
+  }
+
+  .social-media .icon-contatos:hover i {
+    color: #fff;
+  }
+
+  .social-media .icon-contato {
+    margin-right: 0;
+    font-size: 1.2rem;
+    line-height: 36px;
+  }
+
+  /* Horário de funcionamento */
+  .horario {
+    background-color: #f5e7df;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 3px solid #081D45;
+    border-right: 3px solid #081D45;
+  }
+
+  .horario h6 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+  }
+
+  .horario p {
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+  }
+
+  /* Newsletter */
+  .newsletter-section {
+    background-color: #081D45;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .newsletter-section h5 {
+    margin-bottom: 5px;
+  }
+
+  .newsletter-section .form-control {
+    border-radius: 4px 0 0 4px;
+    border: 1px solid #cee5d0;
+  }
+
+  .newsletter-section .btn {
+    border-radius: 0 4px 4px 0;
+    background-color: #ee5337;
+    border: none;
+    font-weight: 500;
+  }
+
+  /* Informações de contato */
+  .contato-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+
+  .contato-info i {
+    background-color: #f1f8f1;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+  }
+
+  /* Links úteis */
+  .links-uteis li {
+    padding: 5px 0;
+    border-bottom: 1px dashed #eaeaea;
+  }
+
+  .links-uteis li:last-child {
+    border-bottom: none;
+  }
+
+  /* Barra de copyright */
+  .footer__bar {
+    padding-top: 10px;
+    margin-top: 15px;
+    font-size: 0.85rem;
+    color: #6c757d;
+    text-align: center;
+  }
+
+  /* Responsividade */
+  @media (max-width: 768px) {
+    .footer h5 {
+      margin-top: 20px;
+    }
+    
+    .newsletter-section .row {
+      flex-direction: column;
+    }
+    
+    .newsletter-section .col-md-6:first-child {
+      margin-bottom: 15px;
+    }
+  }

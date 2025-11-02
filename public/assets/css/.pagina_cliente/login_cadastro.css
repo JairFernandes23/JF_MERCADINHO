@@ -1,0 +1,262 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+/********************************************************************************/
+/*                              CAMPO DE LOGIN                                 */
+/******************************************************************************/
+ 
+.main_login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(rgba(230, 229, 229, 0.9), rgba(235, 232, 232, 0.9));
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+
+.container_login {
+  width: 80%;
+  max-width: 400px;
+  box-shadow: 0 5px 15px rgba(8, 8, 8, 0.301);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.header_login {
+  background-color: #ee5337;
+  padding: 20px;
+  text-align: center;
+}
+
+.header_login img {
+  max-width: 250px;
+}
+
+.formulario_login {
+  background-color: white;
+  padding: 30px;
+}
+
+.titulo_login {
+  text-decoration: none;
+  margin-bottom: 25px;
+  display: block;
+}
+
+.titulo_login h3 {
+  color: #ee5337;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.input-grou {
+  margin-bottom: 20px;
+}
+
+.input-grou label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #555;
+}
+
+.input-grou input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.input-grou input:focus {
+  border-color: #ee5337;
+  outline: none;
+}
+
+.link_criar {
+  text-align: center;
+  margin: 20px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.link_nova_conta {
+  color: #ee5337;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link_nova_conta:hover {
+  text-decoration: underline;
+  color: #c4422b;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #ee5337;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #c4422b;
+}
+
+.alert {
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/********************************************************************************/
+/*                              CAMPO DE CADASTRO                              */
+/******************************************************************************/
+
+ 
+.main_cadastro {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(rgba(230, 229, 229, 0.9), rgba(235, 232, 232, 0.9)); 
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+
+.container_cadastro {
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.315);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.header_cadastro {
+  background-color: #ee5337;
+  padding: 20px;
+  text-align: center;
+}
+
+.header_cadastro img {
+  max-width: 250px;
+}
+
+.formulario_cadastro {
+  background-color: white;
+  padding: 30px;
+}
+
+.titulo_login {
+  text-decoration: none;
+  margin-bottom: 25px;
+  display: block;
+}
+
+.titulo_login h3 {
+  color: #ee5337;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.input-grou {
+  margin-bottom: 20px;
+}
+
+.input-grou label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #555;
+}
+
+.input-grou input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.input-grou input:focus {
+  border-color: #ee5337;
+  outline: none;
+}
+
+.link_login {
+  text-align: center;
+  margin: 20px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.link_nova_conta {
+  color: #ee5337;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link_nova_conta:hover {
+  text-decoration: underline;
+  color: #c4422b;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #ee5337;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #c4422b;
+}
+
+.alert {
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+

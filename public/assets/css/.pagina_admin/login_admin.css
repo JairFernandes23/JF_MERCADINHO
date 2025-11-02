@@ -1,0 +1,73 @@
+.main_admin {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 88.4vh;  
+    background-image: linear-gradient(#2323, #4212);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  .container_admin {
+    margin-top: -50px;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.836);
+    width: 370px;
+  }
+  
+  .formulario_admin .titulo_admin {
+    font-size: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .input-grou {
+    margin-bottom: 10px;
+  }
+  
+  .input-grou label {
+    display: block;
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 5px;
+  }
+  
+  .input-grou input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  
+  
+  .input-grou input:focus {
+    border-color: #0056b3;
+    outline: none;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ee5337;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    background-color: #d6381c;
+  }

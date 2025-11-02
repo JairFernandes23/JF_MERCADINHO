@@ -1,0 +1,343 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Estilo do corpo da página */
+.container_completo {
+    font-family: "Poppins", sans-serif;
+    background-color: #e7e7e738;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Estilo do container centralizado */
+.container_confirmacao {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgb(127 123 123 / 78%);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    margin: auto;
+}
+
+/* Estilo do título */
+.titulo_confirmacao_conta {
+    color: #4CAF50;
+    font-size: 28px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+/* Estilo para os parágrafos */
+.paragrafo_confirmacao_conta {
+    font-size: 16px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Estilo para a mensagem de instruções */
+.instructions {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Estilo do bloco com dica para reenvio */
+.tip {
+    margin-top: 20px;
+}
+
+/* Estilo do botão */
+.botao_de_conta {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: auto;
+    min-width: 120px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+/* Estilo para o botão quando o mouse passa por cima */
+.botao_de_conta:hover {
+    background-color: #45a049;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.botao_de_conta:active {
+    transform: translateY(0);
+}
+
+/********************************************************************************/
+/*                              PAGINA DE CONTA ATIVADA                        */
+/********************************************************************************/
+
+/* Estilo do container centralizado */
+.container_ativada {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgb(127 123 123 / 78%);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    margin: auto;
+}
+
+/* Estilo para o bloco com a ação */
+.action {
+    margin-top: 20px;
+}
+
+/********************************************************************************/
+/*                              MEDIA QUERIES - RESPONSIVIDADE                 */
+/********************************************************************************/
+
+/* Extra Large screens (1200px and up) */
+@media (min-width: 1200px) {
+    .container_confirmacao,
+    .container_ativada {
+        max-width: 700px;
+        padding: 40px;
+    }
+    
+    .titulo_confirmacao_conta {
+        font-size: 32px;
+        margin-bottom: 25px;
+    }
+    
+    .paragrafo_confirmacao_conta {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+    
+    .botao_de_conta {
+        padding: 14px 28px;
+        font-size: 18px;
+    }
+}
+
+/* Large screens (992px to 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+    .container_confirmacao,
+    .container_ativada {
+        max-width: 600px;
+        padding: 35px;
+    }
+}
+
+/* Medium screens (768px to 991px) - Tablets */
+@media (max-width: 991px) and (min-width: 768px) {
+    .container_completo {
+        padding: 15px;
+    }
+    
+    .container_confirmacao,
+    .container_ativada {
+        max-width: 500px;
+        padding: 30px 25px;
+    }
+    
+    .titulo_confirmacao_conta {
+        font-size: 26px;
+        margin-bottom: 18px;
+    }
+    
+    .paragrafo_confirmacao_conta {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+    
+    .botao_de_conta {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+}
+
+/* Small screens (576px to 767px) - Large phones in landscape */
+@media (max-width: 767px) and (min-width: 576px) {
+    .container_completo {
+        padding: 15px;
+        align-items: flex-start;
+        padding-top: 40px;
+    }
+    
+    .container_confirmacao,
+    .container_ativada {
+        max-width: 100%;
+        padding: 25px 20px;
+        margin: 0 10px;
+    }
+    
+    .titulo_confirmacao_conta {
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+    
+    .paragrafo_confirmacao_conta {
+        font-size: 15px;
+        margin-bottom: 12px;
+        text-align: left;
+    }
+    
+    .botao_de_conta {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    
+    .tip,
+    .action {
+        margin-top: 15px;
+    }
+}
+
+/* Extra small screens (less than 576px) - Mobile phones */
+@media (max-width: 575px) {
+    .container_completo {
+        padding: 10px;
+        align-items: flex-start;
+        padding-top: 30px;
+        min-height: 100vh;
+    }
+    
+    .container_confirmacao,
+    .container_ativada {
+        padding: 20px 15px;
+        border-radius: 10px;
+        margin: 0;
+        box-shadow: 0 2px 6px rgba(127, 123, 123, 0.5);
+    }
+    
+    .titulo_confirmacao_conta {
+        font-size: 22px;
+        margin-bottom: 15px;
+        line-height: 1.3;
+    }
+    
+    .paragrafo_confirmacao_conta {
+        font-size: 14px;
+        margin-bottom: 10px;
+        text-align: left;
+        line-height: 1.6;
+    }
+    
+    .instructions {
+        font-size: 14px;
+        text-align: center;
+    }
+    
+    .botao_de_conta {
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 15px;
+        margin-top: 15px;
+        border-radius: 8px;
+    }
+    
+    .tip,
+    .action {
+        margin-top: 15px;
+    }
+}
+
+/* Very small screens (less than 360px) - Very small phones */
+@media (max-width: 359px) {
+    .container_completo {
+        padding: 8px;
+        padding-top: 20px;
+    }
+    
+    .container_confirmacao,
+    .container_ativada {
+        padding: 15px 12px;
+        border-radius: 8px;
+    }
+    
+    .titulo_confirmacao_conta {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+    
+    .paragrafo_confirmacao_conta {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+    
+    .botao_de_conta {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+}
+
+/* Landscape orientation for small devices */
+@media (max-height: 500px) and (orientation: landscape) {
+    .container_completo {
+        min-height: auto;
+        padding: 10px;
+        align-items: center;
+    }
+    
+    .container_confirmacao,
+    .container_ativada {
+        padding: 15px 20px;
+    }
+    
+    .titulo_confirmacao_conta {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    
+    .paragrafo_confirmacao_conta {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+    
+    .tip,
+    .action {
+        margin-top: 10px;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .container_confirmacao,
+    .container_ativada {
+        box-shadow: 0 2px 4px rgba(127, 123, 123, 0.6);
+    }
+}
+
+/* Print styles */
+@media print {
+    .container_completo {
+        background-color: white;
+        color: black;
+    }
+    
+    .container_confirmacao,
+    .container_ativada {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .botao_de_conta {
+        display: none;
+    }
+}
